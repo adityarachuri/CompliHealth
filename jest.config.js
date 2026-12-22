@@ -22,6 +22,7 @@ const customJestConfig = {
     "app/**/*.{js,jsx,ts,tsx}",
     "lib/**/*.{js,jsx,ts,tsx}",
     "contexts/**/*.{js,jsx,ts,tsx}",
+    "middleware.ts",
     "!**/*.d.ts",
     "!**/node_modules/**",
     "!**/layout.tsx",
